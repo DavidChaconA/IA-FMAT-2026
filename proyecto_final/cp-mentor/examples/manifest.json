@@ -1,0 +1,150 @@
+{
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "dimensions": 384,
+  "chunk_max_tokens": 450,
+  "overlap_tokens": 60,
+  "collections": {
+    "codeforces": {
+      "documents": 20,
+      "chunks": 27,
+      "included": [
+        {
+          "id": "1003/A",
+          "title": "Polycarp's Pockets"
+        },
+        {
+          "id": "1005/A",
+          "title": "Tanya and Stairways"
+        },
+        {
+          "id": "1006/A",
+          "title": "Adjacent Replacements"
+        },
+        {
+          "id": "1009/A",
+          "title": "Game Shopping"
+        },
+        {
+          "id": "1013/A",
+          "title": "Piles With Stones"
+        },
+        {
+          "id": "1015/A",
+          "title": "Points in Segments"
+        },
+        {
+          "id": "1017/A",
+          "title": "The Rank"
+        },
+        {
+          "id": "1028/A",
+          "title": "Find Square"
+        },
+        {
+          "id": "1030/A",
+          "title": "In Search of an Easy Problem"
+        },
+        {
+          "id": "1031/A",
+          "title": "Golden Plate"
+        },
+        {
+          "id": "1038/A",
+          "title": "Equality"
+        },
+        {
+          "id": "1041/A",
+          "title": "Heist"
+        },
+        {
+          "id": "1047/A",
+          "title": "Little C Loves 3 I"
+        },
+        {
+          "id": "1054/A",
+          "title": "Elevator or Stairs?"
+        },
+        {
+          "id": "1056/A",
+          "title": "Determine Line"
+        },
+        {
+          "id": "1061/A",
+          "title": "Coins"
+        },
+        {
+          "id": "1064/A",
+          "title": "Make a triangle!"
+        },
+        {
+          "id": "1065/A",
+          "title": "Vasya and Chocolate"
+        },
+        {
+          "id": "1075/A",
+          "title": "The King's Race"
+        },
+        {
+          "id": "1268/C",
+          "title": "K Integers"
+        }
+      ]
+    },
+    "cp_algorithms": {
+      "documents": 12,
+      "chunks": 233,
+      "included": [
+        {
+          "id": "cp-algorithms:algebra/euclid-algorithm.md",
+          "title": "Euclidean algorithm for computing the greatest common divisor"
+        },
+        {
+          "id": "cp-algorithms:algebra/extended-euclid-algorithm.md",
+          "title": "Extended Euclidean Algorithm"
+        },
+        {
+          "id": "cp-algorithms:data_structures/disjoint_set_union.md",
+          "title": "Disjoint Set Union"
+        },
+        {
+          "id": "cp-algorithms:data_structures/fenwick.md",
+          "title": "Fenwick Tree"
+        },
+        {
+          "id": "cp-algorithms:data_structures/segment_tree.md",
+          "title": "Segment Tree"
+        },
+        {
+          "id": "cp-algorithms:dynamic_programming/knapsack.md",
+          "title": "Knapsack Problem"
+        },
+        {
+          "id": "cp-algorithms:graph/breadth-first-search.md",
+          "title": "Breadth-first search"
+        },
+        {
+          "id": "cp-algorithms:graph/depth-first-search.md",
+          "title": "Depth First Search"
+        },
+        {
+          "id": "cp-algorithms:graph/dijkstra.md",
+          "title": "Dijkstra Algorithm"
+        },
+        {
+          "id": "cp-algorithms:graph/dijkstra_sparse.md",
+          "title": "Dijkstra on sparse graphs"
+        },
+        {
+          "id": "cp-algorithms:graph/hld.md",
+          "title": "Heavy-light decomposition"
+        },
+        {
+          "id": "cp-algorithms:num_methods/binary_search.md",
+          "title": "Binary search"
+        }
+      ]
+    }
+  },
+  "source_revision": "9392ad98aabadd2bc2feab65b91881918dfe560e",
+  "archive_sha256": "4390aca442868a3ce2603936f1d93630c31d92a4429f6833d5baaf44f551ccfc"
+}

@@ -16,7 +16,7 @@ Carpetas organizadas según `Lista_de_ejercicios.md` del repositorio del profeso
 
 ## Proyecto final
 
-- [CP Mentor](proyecto_final/cp-mentor/): mentor de programación competitiva con RAG, Streamlit, FastAPI y ChromaDB. Incluye el dataset de entrada y las instrucciones para generar los embeddings; no incluye bases vectoriales ni claves.
+- [CP Mentor](proyecto_final/cp-mentor/): mentor de programación competitiva con RAG, Streamlit, FastAPI y ChromaDB. Incluye una base de demostración de 1.45 MB para probar sin generar el corpus, el dataset de entrada y las instrucciones para generar el índice completo. No incluye claves.
 
 ## Extras
 

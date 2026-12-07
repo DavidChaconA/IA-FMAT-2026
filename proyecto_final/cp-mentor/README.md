@@ -51,9 +51,25 @@ OPENAI_API_KEY=
 
 Obtén tu clave en [Google AI Studio](https://aistudio.google.com/apikey) o
 [OpenAI](https://platform.openai.com/api-keys). El LLM necesita internet y cuota
-API; los embeddings se calculan localmente. No subas `.env` ni las bases a Git.
+API; los embeddings se calculan localmente. No subas `.env` ni las bases de trabajo a Git; la muestra preparada está en `examples/`.
 
-## Generar el índice
+## Probar sin generar el corpus
+
+Incluimos una [base de demostración](examples/README.md) con **20 problemas de
+Codeforces y 12 artículos de CP-Algorithms**, ya vectorizados (260 fragmentos).
+Después de instalar las dependencias:
+
+```bash
+python -m zipfile -e examples/chroma-demo.zip data
+```
+
+Pon **`CHROMA_PATH=data/chroma-demo`** en `.env` y continúa en «Abrir la aplicación».
+Omite la generación del índice. La muestra permite probar búsqueda binaria,
+Dijkstra, Fenwick y otros temas, pero no incluye todo el corpus. Necesitas una clave
+para el LLM; BGE se descarga la primera vez para calcular el vector de la pregunta.
+Extrae el ZIP solo una vez, nunca sobre una base abierta o con apuntes añadidos.
+
+## Generar el índice completo
 
 Desde `cp-mentor/`, con el entorno activado:
 
