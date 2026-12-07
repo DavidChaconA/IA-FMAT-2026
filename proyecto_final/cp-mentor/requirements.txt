@@ -1,0 +1,11 @@
+datasets==4.8.5
+chromadb==1.5.9
+fastembed==0.9.1
+fastapi==0.165.1
+uvicorn==0.55.0
+streamlit==1.68.0
+httpx==0.29.0
+pydantic==2.14.4
+python-dotenv==1.2.4
+openai==2.54.0
+google-genai==1.75.0

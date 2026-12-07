@@ -14,6 +14,10 @@ Carpetas organizadas según `Lista_de_ejercicios.md` del repositorio del profeso
 | [Ejercicio 8](Ejercicio%208/) | Q-learning, ejercicio 1 |
 | [Ejercicio 9](Ejercicio%209/) | Razonamiento lógico, ejercicio 1 |
 
+## Proyecto final
+
+- [CP Mentor](proyecto_final/cp-mentor/): mentor de programación competitiva con RAG, Streamlit, FastAPI y ChromaDB. Incluye el dataset de entrada y las instrucciones para generar los embeddings; no incluye bases vectoriales ni claves.
+
 ## Extras
 
 - [Mapa de México](Extras/Mapa%20de%20Mexico/): ejercicio 2 de búsqueda informada.
