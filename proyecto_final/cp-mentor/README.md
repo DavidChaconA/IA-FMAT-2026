@@ -5,7 +5,8 @@
 Mentor de programación competitiva con RAG: consulta Codeforces, CP-Algorithms
 y apuntes propios para responder con fuentes. Usa Streamlit, FastAPI, ChromaDB,
 embeddings locales BGE y Gemini u OpenAI. El [reporte](REPORTE.md) explica el corpus,
-las decisiones de búsqueda y sus límites.
+las decisiones de búsqueda y sus límites. La [demostración en video](VIDEO.md)
+muestra cómo usar la plataforma.
 
 ## Arquitectura general
 

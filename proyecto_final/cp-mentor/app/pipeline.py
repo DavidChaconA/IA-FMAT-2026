@@ -66,7 +66,8 @@ class Mentor:
             if (not isinstance(chosen, list) or len(chosen) > request.top_k
                     or any(type(i) is not int or not 1 <= i <= len(rows) for i in chosen)
                     or len(set(chosen)) != len(chosen)):
-                raise ProviderError('El modelo devolvió una selección de contexto inválida.')
+                # Una selección defectuosa no debe romper la conversación.
+                chosen = list(range(1, min(request.top_k, len(rows)) + 1))
             rows = [rows[i - 1] for i in chosen]
         evidence = [Citation(id=i, source=row['source'], title=row.get('title') or row['id'],
                             url=safe_url(row.get('url')), text=row['text'], score=row['score'], chunk_id=row['id'])

@@ -114,8 +114,10 @@ def hybrid_search(collections, vector, query, top_k, source, intent, catalog, ca
     for (name, ident), (text, meta, cosine) in candidates.items():
         rec = by_key[(name, ident)]
         title, section = lexical(rec)
+        # Los apuntes cuyo nombre coincide con la consulta no deben perderse entre editoriales.
+        note_match = rec['source'] == 'notes' and bool(qterms & rec['title_terms'])
         # Pesos manuales: favorecen títulos y secciones, pero no representan probabilidades.
-        bonus = 0.16 * title + 0.09 * section
+        bonus = 0.16 * title + 0.09 * section + (0.18 if note_match else 0)
         if intent == 'concept' and rec['source'] == 'cp-algorithms':
             bonus += 0.10
             if chunk_order(ident) == (0, 0):
