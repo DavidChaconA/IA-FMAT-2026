@@ -13,6 +13,7 @@ Carpetas organizadas según `Lista_de_ejercicios.md` del repositorio del profeso
 | [Ejercicio 7](Ejercicio%207/) | Clustering con k-medias, ejercicio 1 |
 | [Ejercicio 8](Ejercicio%208/) | Q-learning, ejercicio 1 |
 | [Ejercicio 9](Ejercicio%209/) | Razonamiento lógico, ejercicio 1 |
+| [Ejercicio 10](Ejercicio%2010/) | Visión computacional con YOLO |
 
 ## Proyecto final
 
